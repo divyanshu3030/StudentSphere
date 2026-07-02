@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  background: url('images/bca.webp') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  min-height: 100vh;
+  height: auto;
+  backdrop-filter: blur(8px);
+}
+
+.left, .right {
+  width: 100%;
+}
+
+/* LEFT SECTION */
+.left {
+  position: relative;
+  flex: 1;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.logo-area {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.logo-area img {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.left h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+/* RIGHT SECTION */
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* LOGIN BOX */
+.login-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 300px;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  color: #fff;
+}
+
+.input-box label {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  color: #aaa;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+  top: -10px;
+  font-size: 12px;
+  color: #38bdf8;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.register {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.register a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* 🔥 RESPONSIVE DESIGN */
+
+/* 📱 MOBILE (0–768px) */
+@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .left {
+    padding: 25px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .left h1 {
+    font-size: 26px;
+  }
+
+  .left p {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .logo-area {
+    position: static;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .right {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .login-box {
+    width: 100%;
+    max-width: 350px;
+    padding: 25px;
+  }
+}
+
+/* 🔥 MID SCREEN FIX (600–900px issue solve) */
+@media (max-width: 900px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  .login-box {
+    margin: auto;
+  }
+}
+
+/* 💻 TABLET (768px+) */
+@media (min-width: 768px) {
+
+  .container {
+    flex-direction: row;
+  }
+
+  .left {
+    text-align: left;
+    padding: 50px;
+  }
+
+  .left h1 {
+    font-size: 32px;
+  }
+
+  .left p {
+    max-width: 400px;
+  }
+
+  .logo-area {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+  }
+}
+
+/* 🖥 LARGE SCREENS */
+@media (min-width: 1024px) {
+
+  .left h1 {
+    font-size: 40px;
+  }
+
+  .left p {
+    font-size: 16px;
+  }
+
+  .login-box {
+    width: 320px;
+  }
+}
+
+/* 📱 EXTRA SMALL */
+@media (max-width: 480px) {
+
+  .left h1 {
+    font-size: 20px;
+  }
+
+  .login-box {
+    padding: 20px;
+  }
+
+  .btn {
+    font-size: 14px;
+  }
+}

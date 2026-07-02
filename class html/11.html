@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <title>Class 11 - Subjects</title>
+    <link rel="stylesheet" href="../css/class.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo-area">
+                <img src="../logo/logo.png" alt="logo">
+                <h2>Student Sphere</h2>
+            </div>
+
+            <div class="menu-toggle" id="menuBtn">
+               <i class="bi bi-list"></i>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="home.php">Home</a></li>
+                <li><a href="forum.html">Forum</a></li>
+                <li><a href="index.html" id="loginBtn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>Class 11</h2>
+            <ul>
+                <li onclick="filterCards('all')">All</li>
+                <li onclick="filterCards('Physics')">Physics</li>
+                <li onclick="filterCards('Chemistry')">Chemistry</li>
+                <li onclick="filterCards('maths')">Maths</li>
+                <li onclick="filterCards('hindi')">Hindi</li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main">
+
+            <input type="text" id="searchInput" placeholder="Search subject..." onkeyup="searchCards()">
+            <div class="content">
+
+                <!-- Physics -->
+                <div class="card" data-subject="Physics">
+                    <img src="../photos/11 photos/11 physics/1.jpg">
+                    <h3>Chapter 1 Units and Measurements</h3>
+                    <a href="https://youtu.be/tx76BJIqOd4?si=E1Fdm_UGqlOvKN1M" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="Physics">
+                    <img src="../photos/11 photos/11 physics/2.avif">
+                    <h3>Chapter 2 Motion in a Straight Line</h3>
+                    <a href="https://youtu.be/HYQdPGN3ZXQ?si=HOOV1-UABBLfisX-" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+                <div class="card" data-subject="Physics">
+                    <img src="../photos/11 photos/11 physics/3.avif">
+                    <h3>Chapter 3 Motion in a Plane</h3>
+                    <a href="https://youtu.be/JYdznU0Zps0?si=5jrBId2_21ReNQav" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="Physics">
+                    <img src="../photos/11 photos/11 physics/4.avif">
+                    <h3>Chapter 4 Laws of Motion</h3>
+                    <a href="https://youtu.be/PLQ0_vZF25o?si=CKcdEZhEFYT1as0O" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="Physics">
+                    <img src="../photos/11 photos/11 physics/5.avif">
+                    <h3>Chapter 5 Work, Energy and Power </h3>
+                    <a href="https://youtu.be/eACeA8W0tCQ?si=WiI9KMer7XHmONWu" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <!-- Chemistry -->
+                <div class="card" data-subject="Chemistry">
+                    <img src="../photos/11 photos/11 chemistry/1.jpg">
+                    <h3>Chapter 1 Some Basic Concepts of Chemistry</h3>
+                    <a href="https://youtu.be/1t9Dq4wyhBw?si=s06ttpfcilRJJYTh" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="Chemistry">
+                    <img src="../photos/11 photos/11 chemistry/2.avif">
+                    <h3>Chapter 2
+                        Structure of Atom</h3>
+                    <a href="https://youtu.be/S7uLXHDTamo?si=LwoIbtPaHtbZhi3p" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="Chemistry">
+                    <img src="../photos/11 photos/11 chemistry/3.avif">
+                    <h3>Chapter 3 Classification of Elements and Periodicity in Properties</h3>
+                    <a href="https://youtu.be/I55bzdbtY2k?si=Adda90QuDmTbyhyj" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="Chemistry">
+                    <img src="../photos/11 photos/11 chemistry/4.avif">
+                    <h3>Chapter 4 Chemical Bonding and Molecular Structure</h3>
+                    <a href="https://youtu.be/qle-q0CxtJk?si=64P9u7rR-XzrqEDz" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="Chemistry">
+                    <img src="../photos/11 photos/11 chemistry/5.avif">
+                    <h3>Chapter 5 Thermodynamics </h3>
+                    <a href="https://youtu.be/NzB2YwNndZw?si=XLlC-LDSS3nKyQfX" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <!-- Maths -->
+                <div class="card" data-subject="maths">
+                    <img src="../photos/11 photos/11 maths/1.jpg">
+                    <h3>Chapter 1 Sets</h3>
+                    <a href="https://youtu.be/U9vZuAqjL3I?si=RXVA0Nhhynu3Wdfc" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="maths">
+                    <img src="../photos/11 photos/11 maths/2.avif">
+                    <h3>Chapter 2 Relations and Functions</h3>
+                    <a href="https://youtu.be/7BomsDdbUiQ?si=5SmwYinpXF89T7rj" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="maths">
+                    <img src="../photos/11 photos/11 maths/3.avif">
+                    <h3>Chapter 3 Trigonometric Functions </h3>
+                    <a href="https://youtu.be/Ci83kXkJriE?si=Z5EQOB85s7yGHdYm" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="maths">
+                    <img src="../photos/11 photos/11 maths/4.avif">
+                    <h3>Chapter 4 Complex Numbers</h3>
+                    <a href="https://youtu.be/YCTr5PWLZKg?si=61RYUK72ZrQfwh3f" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="maths">
+                    <img src="../photos/11 photos/11 maths/5.avif">
+                    <h3>Chapter 5 Linear Inequalities</h3>
+                    <a href="https://youtu.be/SyhzG1ok31Y?si=-tCHHe9FIWMnpIr8" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <!-- Hindi -->
+                <div class="card" data-subject="hindi">
+                    <img src="../photos/11 photos/11 hindi/1.avif">
+                    <h3>Chapter 1 Namak Ka Daroga</h3>
+                    <a href="https://youtu.be/TL0_M2qWB9g?si=cenbsnPVe5fkUkS9" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="hindi">
+                    <img src="../photos/11 photos/11 hindi/2.avif">
+                    <h3>Chapter 2 Miyan Nasiruddin</h3>
+                    <a href="https://youtu.be/U9GNH0LN_I0?si=HZg3b-hlAisC_WxI" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="hindi">
+                    <img src="../photos/11 photos/11 hindi/3.avif">
+                    <h3>Chapter 3 Appu Ke Sath Dhai Saal</h3>
+                    <a href="https://youtu.be/PzNahPsekhE?si=cwS87b6yY9QtGhk0" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="hindi">
+                    <img src="../photos/11 photos/11 hindi/4.avif">
+                    <h3>Chapter 4 Vidai Sambhashan</h3>
+                    <a href="https://youtu.be/38JvvoYc-_E?si=nqHK3u9eEGr-RMrt" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <div class="card" data-subject="hindi">
+                    <img src="../photos/11 photos/11 hindi/5.avif">
+                    <h3>Chapter 5 Galta Loha</h3>
+                    <a href="https://youtu.be/KQfrb-ULT7g?si=3f3Zp3D0qF88OjWt" class="btn">Watch Lecture</a>
+                    <a href="#" class="btn notes">Download Notes</a>
+                </div>
+
+                <footer class="footer">
+        <div class="links">
+            <div class="links-1">
+                <ul>
+                    <li>Site Information</li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="forum.html">Forum</a></li>
+                </ul>
+            </div>
+
+            <div class="links-1">
+                <ul>
+                    <li>Explore</li>
+                    <li><a href="https://www.geeksforgeeks.org/problem-of-the-day">Practice Problem</a></li>
+
+                </ul>
+            </div>
+
+            <div class="links-1">
+                <ul>
+                    <li>Tutorials</li>
+                    <li><a href="https://www.geeksforgeeks.org/dsa/geeksforgeeks-practice-best-online-coding-platform/">Programming</a></li>
+                    <li><a href="https://www.geeksforgeeks.org/web-tech/web-technology/">Web Technology</a></li>
+                    <li><a href="https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/">DSA</a></li>
+                </ul>
+            </div>
+
+            <div class="links-1">
+                <ul>
+                    <li>Preparation Corner</li>
+                    <li><a href="https://www.geeksforgeeks.org/interview-prep/interview-corner/">Interview corner</a></li>
+                    <li><a href="https://www.geeksforgeeks.org/aptitude/aptitude-questions-and-answers/">Aptitude</a></li>
+                    <li><a href="https://www.geeksforgeeks.org/html/web-developer-interview-questions-and-answers/">Interview question</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <hr style="background-color: black; height: 1px; border: none;">
+
+        <div class="copyright">
+            <h4>@StudentSphere, All rights reserved</h4>
+        </div>
+    </footer>
+
+            </div>
+        </div>
+
+
+
+    </div>
+
+
+
+    <script src="../class.js">
+
+    </script>
+
+</body>
+
+</html>
